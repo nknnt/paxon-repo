@@ -34,10 +34,10 @@
         "languages": ["C++"]
     },
     "ndr": {
-        "version": "1.5.0",
+        "version": "2.0.0",
         "description": "A lightweight scripting runtime for NetDust.",
         "languages": ["C++", "Objective-C"],
-        "sha256": "2508f64cd296b38017f232384cd6f89de2016cfea63f68c595d97f81d8fd7e16"
+        "sha256": "31c05ceccb1ca1edbf095d8321e312f311804a30330841333005b1463290eeb1"
     },
     "t1tan": {
         "version": "0.2.0",
