@@ -17,7 +17,7 @@
   "std.math.nd": {
     "url": "https://raw.githubusercontent.com/nknnt/netdust/main/std/math.nd",
     "version": "1.0.0",
-    "sha256": "961e6c01b62628de1779a75ffc16347dbb47110668063141724ec8b1d955e5b9"
+    "sha256": "554a3f9feac4b54ff195578f30c7ecaa019f63a959407ddce0fcc9795056aaa7"
   },
   "std.random.nd": {
     "url": "https://raw.githubusercontent.com/nknnt/netdust/main/std/random.nd",
