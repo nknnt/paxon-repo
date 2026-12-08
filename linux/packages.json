@@ -67,10 +67,10 @@
         "sha256": "d91a16792a7b530fb78081824cce9978046951c82556ac0aeeb5fddc2ea52faa"
     },
     "ndr": {
-        "version": "1.6.0",
+        "version": "2.0.0",
         "description": "A lightweight scripting runtime for NetDust.",
         "languages": ["C++"],
-        "sha256": "07f14b58c19a095fda7357eeeb9ed55da81f9391a62589a7391ed1306305892d"
+        "sha256": "05ca8fdb34634b4c2d1cc982dc41ed8494183b2bafd91902d33d5dc799af34c5"
     },
     "t1tan": {
         "version": "0.2.0",
