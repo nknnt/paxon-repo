@@ -132,6 +132,19 @@
         "languages": ["C++"],
         "sha256": "292b3bc456ca6a33bd0523e6781e20492d876e5e314e53903cf93f59d43859fd"
     },
+    "nssys": {
+        "version": "0.1.2",
+        "description": "ni server system. Server status and service control.",
+        "languages": ["C++"],
+        "sub_packages": ["nssysd"],
+        "sha256": "17cfa23c0232b374953132754cf911c5e795d526073beb122db4f7d1486d0b8d"
+    },
+    "nssysd": {
+        "version": "0.1.2",
+        "description": "ni server system daemon.",
+        "languages": ["C++"],
+        "sha256": "4ff307233aa86a89f8e265fa0564567777f8b644081dbfea5dd3a04662159c9b"
+    },
     "neko": {
         "version": "1.0.0",
         "description": "A simple neko in your terminal.",
