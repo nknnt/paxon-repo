@@ -1,9 +1,9 @@
 {
     "paxon": {
-        "version": "1.7.5",
+        "version": "1.8.0",
         "description": "Ni official package manager.",
         "languages": ["C++"],
-        "sha256": "cc6e47e7ed273d71149c9236126f97fc40f4eef40913ffb6c9836f9f07c68a26"
+        "sha256": "2cc4afa5bb10d4022d675c75805bd74ef6515ec41c99cdb35a69d328093714be"
     },
     "ipx": {
         "version": "2.0.1",
