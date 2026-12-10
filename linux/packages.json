@@ -23,6 +23,12 @@
         "languages": ["C++"],
         "sha256": "7e9f599af68d761df411e47a94ad0dd051eb664620a6e2681ad04926c10f43aa"
     },
+    "zsleep": {
+        "version": "1.0.0",
+        "description": "Simple sleep/wake history utility.",
+        "languages": ["C++"],
+        "sha256": "8538e75ceeb163f99dab7807abd8a56d49de1f813eeb71655e273e0c5b4feec1"
+    },
     "lock": {
         "version": "1.0",
         "description": "Simple terminal lock.",
