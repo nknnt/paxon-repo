@@ -114,6 +114,12 @@
         "languages": ["C++"],
         "sha256": "bb580e61f411aef7bb28c9008301b78b1256164a966fa2b2326dfd4efac784b3"
     },
+    "sentinox": {
+        "version": "0.1.0",
+        "description": "Site up checker with cert expiry warnings.",
+        "languages": ["C++"],
+        "sha256": "64bc019b609429a2484ce50a92897e58f07349fce10ce4e06e70b03f737ac8b7"
+    },
     "notify-bridge": {
         "version": "1.0.0",
         "description": "NetDust feature: desktop notifications (revit: feature notify-bridge as notify;).",
