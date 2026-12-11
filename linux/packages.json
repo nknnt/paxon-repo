@@ -51,6 +51,12 @@
         "languages": ["C++"],
         "sha256": "8687f526ec4b33bbb298f17281cecad5ce185798503fdfb36427294f6fb994d6"
     },
+    "uinfo": {
+        "version": "1.4.0",
+        "description": "Minimal fetch.",
+        "languages": ["C++"],
+        "sha256": "94d831c3f70e8e51c13af0b98494c9daa62c38b4cfd482f7a8d6cca6ec215e99"
+    },
     "femto": {
         "version": "2.1.0",
         "description": "A tiny terminal text editor for macOS with search, undo, and line numbers.",
