@@ -29,6 +29,16 @@ paxon -S netdust@<package-name>
 
 -----
 
+## Linux 构建环境
+
+本仓库中的部分 Linux 预编译软件包在 **Ubuntu Server 26.04 LTS**(x86_64,glibc 2.43)上构建。
+
+> [!NOTE]
+> 这些二进制文件需要 **glibc 2.43 或更高版本**,在较旧的发行版(例如 Ubuntu 24.04、Debian 12)上可能无法运行。
+> 如果出现 `` version `GLIBC_2.43' not found `` 错误,请使用 `ldd --version` 检查版本。如果版本较低,请从源码构建。
+
+-----
+
 ## 私有软件包
 
 使用 **paxon 1.7.0 或更高版本**,你可以发布只有你自己、你授权的人,或持有分享密钥的人才能安装的软件包。私有软件包存放在 [NKNNT Passport](https://passport.nknnt.com),而不是这个仓库,名称格式为 `handle@package`。
