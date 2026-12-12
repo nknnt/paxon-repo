@@ -29,6 +29,16 @@ paxon -S netdust@<package-name>
 
 -----
 
+## Linux 빌드 환경
+
+이 저장소의 일부 Linux 사전 빌드 패키지는 **Ubuntu Server 26.04 LTS** (x86_64, glibc 2.43)에서 빌드됩니다.
+
+> [!NOTE]
+> 이 바이너리는 **glibc 2.43 이상**이 필요하며, 이전 배포판(예: Ubuntu 24.04, Debian 12)에서는 실행되지 않을 수 있습니다.
+> `` version `GLIBC_2.43' not found `` 오류가 나타나면 `ldd --version`으로 버전을 확인하세요. 더 낮은 버전이라면 소스에서 직접 빌드해 주세요.
+
+-----
+
 ## 비공개 패키지
 
 **paxon 1.7.0 이상**에서는 나 자신, 내가 허용한 사람, 공유 키를 가진 사람만 설치할 수 있는 패키지를 게시할 수 있습니다. 비공개 패키지는 이 저장소가 아니라 [NKNNT Passport](https://passport.nknnt.com)에 있으며 `handle@package` 형식의 이름을 사용합니다.
