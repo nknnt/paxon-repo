@@ -29,6 +29,16 @@ paxon -S netdust@<package-name>
 
 -----
 
+## Linux ビルド環境
+
+このリポジトリの一部の Linux 向けビルド済みパッケージは、**Ubuntu Server 26.04 LTS**(x86_64、glibc 2.43)でビルドされています。
+
+> [!NOTE]
+> これらのバイナリには **glibc 2.43 以降**が必要で、古いディストリビューション(例: Ubuntu 24.04、Debian 12)では動作しない場合があります。
+> `` version `GLIBC_2.43' not found `` というエラーが表示された場合は、`ldd --version` でバージョンを確認してください。古い場合は、ソースからビルドしてください。
+
+-----
+
 ## 非公開パッケージ
 
 **paxon 1.7.0 以降** では、自分、許可した人、共有キーを持つ人だけがインストールできるパッケージを公開できます。非公開パッケージはこのリポジトリではなく [NKNNT Passport](https://passport.nknnt.com) に置かれ、`handle@package` という名前で扱います。
