@@ -151,14 +151,14 @@
         "sha256": "292b3bc456ca6a33bd0523e6781e20492d876e5e314e53903cf93f59d43859fd"
     },
     "nssys": {
-        "version": "0.1.2",
+        "version": "0.2.0",
         "description": "ni server system. Server status and service control.",
         "languages": ["C++"],
         "sub_packages": ["nssysd"],
         "sha256": "6686d84e57bee6421ab4bc75c006cf814f63cb5a3d28ff2949bdc39275c4c942"
     },
     "nssysd": {
-        "version": "0.1.2",
+        "version": "0.2.0",
         "description": "ni server system daemon.",
         "languages": ["C++"],
         "sha256": "1e9b7051846e0c2faa072cc0a47dd3977fe436cc84503eb30330b65dc4b1eda2"
