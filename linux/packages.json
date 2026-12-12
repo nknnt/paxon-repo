@@ -155,13 +155,13 @@
         "description": "ni server system. Server status and service control.",
         "languages": ["C++"],
         "sub_packages": ["nssysd"],
-        "sha256": "17cfa23c0232b374953132754cf911c5e795d526073beb122db4f7d1486d0b8d"
+        "sha256": "6686d84e57bee6421ab4bc75c006cf814f63cb5a3d28ff2949bdc39275c4c942"
     },
     "nssysd": {
         "version": "0.1.2",
         "description": "ni server system daemon.",
         "languages": ["C++"],
-        "sha256": "4ff307233aa86a89f8e265fa0564567777f8b644081dbfea5dd3a04662159c9b"
+        "sha256": "1e9b7051846e0c2faa072cc0a47dd3977fe436cc84503eb30330b65dc4b1eda2"
     },
     "neko": {
         "version": "1.0.0",
