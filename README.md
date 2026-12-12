@@ -29,6 +29,16 @@ paxon -S netdust@<package-name>
 
 -----
 
+## Linux build environment
+
+Some prebuilt Linux packages in this repository are built on **Ubuntu Server 26.04 LTS** (x86_64, glibc 2.43).
+
+> [!NOTE]
+> These binaries require **glibc 2.43 or newer** and may not run on older distributions (e.g. Ubuntu 24.04, Debian 12).
+> If you see `` version `GLIBC_2.43' not found ``, check your version with `ldd --version`. If it's older, build the package from source.
+
+-----
+
 ## Private packages
 
 With **paxon 1.7.0 or later** you can publish packages that only you, the people you allow, or holders of a share key can install. Private packages live on [NKNNT Passport](https://passport.nknnt.com), not in this repository, and are named `handle@package`.
