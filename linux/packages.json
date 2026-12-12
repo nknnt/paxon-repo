@@ -163,6 +163,12 @@
         "languages": ["C++"],
         "sha256": "1e9b7051846e0c2faa072cc0a47dd3977fe436cc84503eb30330b65dc4b1eda2"
     },
+    "noroshi": {
+        "version": "0.1.0",
+        "description": "Server status reporter for the passport servers panel.",
+        "languages": ["C++"],
+        "sha256": "167add88d356582bf88d2830b1fb1ff5a17f8c74d832b086506c65f5122edf1d"
+    },
     "neko": {
         "version": "1.0.0",
         "description": "A simple neko in your terminal.",
