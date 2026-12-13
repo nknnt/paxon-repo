@@ -163,6 +163,19 @@
         "languages": ["C++"],
         "sha256": "1e9b7051846e0c2faa072cc0a47dd3977fe436cc84503eb30330b65dc4b1eda2"
     },
+    "hakoniwa": {
+        "version": "0.1.0",
+        "description": "hakoniwa. Artificial life world viewer and CLI.",
+        "languages": ["C++"],
+        "sub_packages": ["hakoniwad"],
+        "sha256": "c54df275530693e98a9429d3ffa8c1e3d9ebd581c3e7ba6b4908d936c722afa5"
+    },
+    "hakoniwad": {
+        "version": "0.1.0",
+        "description": "hakoniwa world daemon.",
+        "languages": ["C++"],
+        "sha256": "4cbf4fe7477cc56b16098068c99709325ed8a7bddad5451fd84af0bdb298b00e"
+    },
    "ndrsrv": {
         "version": "0.1.0",
         "description": "NetDust remote runtime. Runs .nd sent over the tailnet with ndr.",
