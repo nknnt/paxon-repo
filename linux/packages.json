@@ -151,17 +151,17 @@
         "sha256": "292b3bc456ca6a33bd0523e6781e20492d876e5e314e53903cf93f59d43859fd"
     },
     "nssys": {
-        "version": "0.2.0",
+        "version": "0.2.1",
         "description": "ni server system. Server status and service control.",
         "languages": ["C++"],
         "sub_packages": ["nssysd"],
-        "sha256": "6686d84e57bee6421ab4bc75c006cf814f63cb5a3d28ff2949bdc39275c4c942"
+        "sha256": "2504a9ccf42c4ce9e0c851959e19124c38ae35e545b34f4b2cc4d59a16b1ede1"
     },
     "nssysd": {
-        "version": "0.2.0",
+        "version": "0.2.1",
         "description": "ni server system daemon.",
         "languages": ["C++"],
-        "sha256": "1e9b7051846e0c2faa072cc0a47dd3977fe436cc84503eb30330b65dc4b1eda2"
+        "sha256": "3ecc4ec9c9bf9f9240d8bbd0ef68995238ede853d717dd09fbcd78ca6fdb2f3f"
     },
     "hakoniwa": {
         "version": "0.1.0",
