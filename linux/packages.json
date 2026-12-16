@@ -176,6 +176,12 @@
         "languages": ["C++"],
         "sha256": "4cbf4fe7477cc56b16098068c99709325ed8a7bddad5451fd84af0bdb298b00e"
     },
+    "kawaraban": {
+        "version": "0.1.0",
+        "description": "News brief for discord.",
+        "languages": ["C++"],
+        "sha256": "7cc1568851d371b321e61dc6be3d70a6e7cfc40753ab110116b0e562d11b0ca8"
+    },
    "ndrsrv": {
         "version": "0.1.0",
         "description": "NetDust remote runtime. Runs .nd sent over the tailnet with ndr.",
