@@ -189,10 +189,10 @@
         "sha256": "f5c6f718380f577ee25880fdde67452ba9e838a0dc38e6282febcabcc1ae657c"
     },
     "noroshi": {
-        "version": "0.1.0",
+        "version": "0.1.1",
         "description": "Server status reporter for the passport servers panel.",
         "languages": ["C++"],
-        "sha256": "167add88d356582bf88d2830b1fb1ff5a17f8c74d832b086506c65f5122edf1d"
+        "sha256": "3e154656ada63a9a629423129d434131828d59ebf4f650394349c88384d64408"
     },
     "neko": {
         "version": "1.0.0",
