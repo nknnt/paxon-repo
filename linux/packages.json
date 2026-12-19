@@ -29,6 +29,12 @@
         "languages": ["C++"],
         "sha256": "8538e75ceeb163f99dab7807abd8a56d49de1f813eeb71655e273e0c5b4feec1"
     },
+    "zcpu": {
+        "version": "1.0.0",
+        "description": "Simple cpu usage utility.",
+        "languages": ["C++"],
+        "sha256": "b1b5bbb847e4589513ecf735d925cf9aa0636d2cf09ef08425d7c05cc34e0dbd"
+    },
     "lock": {
         "version": "1.0",
         "description": "Simple terminal lock.",
